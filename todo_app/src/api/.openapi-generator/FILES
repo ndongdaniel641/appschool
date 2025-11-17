@@ -1,0 +1,12 @@
+.gitignore
+.npmignore
+api.ts
+base.ts
+common.ts
+configuration.ts
+docs/Customer.md
+docs/CustomerControllerApi.md
+docs/Product.md
+docs/ProductControllerApi.md
+git_push.sh
+index.ts
